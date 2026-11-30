@@ -33,6 +33,14 @@
 },
 {
 "date": "2026-11-02",
+"time": "14:40",
+"kind": "checkin",
+"caption": "Team check-in and daily briefing",
+"src": "photos/AC0F0298C77F834D27E1EA3510A3EFAC.jpg",
+"msg_id": "AC0F0298C77F834D27E1EA3510A3EFAC"
+},
+{
+"date": "2026-11-02",
 "time": "14:52",
 "kind": "dc",
 "caption": "Delivery challan",
@@ -134,6 +142,14 @@
 "caption": "Delivery challan",
 "src": "photos/ACD254F1AA557E8BF1DCA9D2C55801C7.jpg",
 "msg_id": "ACD254F1AA557E8BF1DCA9D2C55801C7"
+},
+{
+"date": "2026-11-03",
+"time": "12:33",
+"kind": "checkin",
+"caption": "Team check-in and daily briefing",
+"src": "photos/AC73648C4423474E2FE546400F37C11D.jpg",
+"msg_id": "AC73648C4423474E2FE546400F37C11D"
 },
 {
 "date": "2026-11-03",
@@ -353,6 +369,14 @@
 },
 {
 "date": "2026-11-05",
+"time": "14:17",
+"kind": "checkin",
+"caption": "Team check-in and daily briefing",
+"src": "photos/AC0B6F7DE3068050E33BBA3A3B029DDD.jpg",
+"msg_id": "AC0B6F7DE3068050E33BBA3A3B029DDD"
+},
+{
+"date": "2026-11-05",
 "time": "14:20",
 "kind": "dc",
 "caption": "Delivery challan",
@@ -555,7 +579,7 @@
 "date": "2026-11-09",
 "time": "13:06",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC52060102E4FFEE3A1F95C682529C4E.jpg",
 "msg_id": "AC52060102E4FFEE3A1F95C682529C4E"
 },
@@ -563,7 +587,7 @@
 "date": "2026-11-09",
 "time": "13:06",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACE60E531A7482475308EEF913C55153.jpg",
 "msg_id": "ACE60E531A7482475308EEF913C55153"
 },
@@ -571,7 +595,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC0B8B4D2574C7DA262ED73F142D15C4.jpg",
 "msg_id": "AC0B8B4D2574C7DA262ED73F142D15C4"
 },
@@ -579,7 +603,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC0C9BEDB983B556C30F1AD3C3A5D2B0.jpg",
 "msg_id": "AC0C9BEDB983B556C30F1AD3C3A5D2B0"
 },
@@ -587,7 +611,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC15CCA1712887A71FDF700EA5E4F742.jpg",
 "msg_id": "AC15CCA1712887A71FDF700EA5E4F742"
 },
@@ -595,7 +619,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC177807C6C171DF2AC88EB244D43838.jpg",
 "msg_id": "AC177807C6C171DF2AC88EB244D43838"
 },
@@ -603,7 +627,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC1A7A7ADDBE5D1BFE92D3735CF54B12.jpg",
 "msg_id": "AC1A7A7ADDBE5D1BFE92D3735CF54B12"
 },
@@ -611,7 +635,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC1ECC3DB50096515B115C927D496299.jpg",
 "msg_id": "AC1ECC3DB50096515B115C927D496299"
 },
@@ -619,7 +643,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC27E59191ED0EF15F3A171CD462594A.jpg",
 "msg_id": "AC27E59191ED0EF15F3A171CD462594A"
 },
@@ -627,7 +651,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC3232EF6EE03006569F1AA0ED1F303B.jpg",
 "msg_id": "AC3232EF6EE03006569F1AA0ED1F303B"
 },
@@ -635,7 +659,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC33BF73F068A6E68053C41755974917.jpg",
 "msg_id": "AC33BF73F068A6E68053C41755974917"
 },
@@ -643,7 +667,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC3BB28C28B42651384D242A8055DC6E.jpg",
 "msg_id": "AC3BB28C28B42651384D242A8055DC6E"
 },
@@ -651,7 +675,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC4DBDE1FD5299B18E4A590E4697B322.jpg",
 "msg_id": "AC4DBDE1FD5299B18E4A590E4697B322"
 },
@@ -659,7 +683,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC51E9383C68602A6BB62B786495A530.jpg",
 "msg_id": "AC51E9383C68602A6BB62B786495A530"
 },
@@ -667,7 +691,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC5BF42643E878B116BB2E85AFB71AB8.jpg",
 "msg_id": "AC5BF42643E878B116BB2E85AFB71AB8"
 },
@@ -675,7 +699,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC6041E99357CBD91DF9EBEBC60C868D.jpg",
 "msg_id": "AC6041E99357CBD91DF9EBEBC60C868D"
 },
@@ -683,7 +707,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC6DBF9D1E6A0EC177C1438F064E6513.jpg",
 "msg_id": "AC6DBF9D1E6A0EC177C1438F064E6513"
 },
@@ -691,7 +715,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC8B8B206C57E548E378C3E659B49AF7.jpg",
 "msg_id": "AC8B8B206C57E548E378C3E659B49AF7"
 },
@@ -699,7 +723,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACA30D19CFE5487C1FA69E84EC2C111A.jpg",
 "msg_id": "ACA30D19CFE5487C1FA69E84EC2C111A"
 },
@@ -707,7 +731,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACB9C7FCCB865E65B2E23BCC5760FFBD.jpg",
 "msg_id": "ACB9C7FCCB865E65B2E23BCC5760FFBD"
 },
@@ -715,7 +739,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACC11DF93A36D3F360D513406DA4FC16.jpg",
 "msg_id": "ACC11DF93A36D3F360D513406DA4FC16"
 },
@@ -723,7 +747,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACE44E2CF4F5E4F3DFE821D75AE36862.jpg",
 "msg_id": "ACE44E2CF4F5E4F3DFE821D75AE36862"
 },
@@ -731,7 +755,7 @@
 "date": "2026-11-09",
 "time": "13:07",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACE567E6898C7DC902BB95E28B942F7C.jpg",
 "msg_id": "ACE567E6898C7DC902BB95E28B942F7C"
 },
@@ -739,7 +763,7 @@
 "date": "2026-11-09",
 "time": "13:08",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACD3C7E941F49CB7CC187C0DDE9C3A89.jpg",
 "msg_id": "ACD3C7E941F49CB7CC187C0DDE9C3A89"
 },
@@ -787,7 +811,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC123BA37DDD9ABF2AB344F52336A8CA.jpg",
 "msg_id": "AC123BA37DDD9ABF2AB344F52336A8CA"
 },
@@ -795,7 +819,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC176FD12F061A68811C596CD7CD3A12.jpg",
 "msg_id": "AC176FD12F061A68811C596CD7CD3A12"
 },
@@ -803,7 +827,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC1C1644BC01BA9DDE75E36D3F14735D.jpg",
 "msg_id": "AC1C1644BC01BA9DDE75E36D3F14735D"
 },
@@ -811,7 +835,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC1E2B0682148A05BB0B96407F73BBC4.jpg",
 "msg_id": "AC1E2B0682148A05BB0B96407F73BBC4"
 },
@@ -819,7 +843,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC2120CFC48D4D1EAB0B362AE0323DF6.jpg",
 "msg_id": "AC2120CFC48D4D1EAB0B362AE0323DF6"
 },
@@ -827,7 +851,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC5F7628ED9E5EEE0C8342ADE2908F6A.jpg",
 "msg_id": "AC5F7628ED9E5EEE0C8342ADE2908F6A"
 },
@@ -835,7 +859,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC6297D099E75E83A5524F03755FFE60.jpg",
 "msg_id": "AC6297D099E75E83A5524F03755FFE60"
 },
@@ -851,7 +875,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC6AA050EBC9B402AF8AFA13341CE77C.jpg",
 "msg_id": "AC6AA050EBC9B402AF8AFA13341CE77C"
 },
@@ -867,7 +891,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC71E20604929285C90EE96A3042CB8A.jpg",
 "msg_id": "AC71E20604929285C90EE96A3042CB8A"
 },
@@ -875,7 +899,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC7EE8BBBB6E7D6DE0DB5F1B1D1E697E.jpg",
 "msg_id": "AC7EE8BBBB6E7D6DE0DB5F1B1D1E697E"
 },
@@ -883,7 +907,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACBE8A90F5EE9C3710B6D1F9E4B86AAC.jpg",
 "msg_id": "ACBE8A90F5EE9C3710B6D1F9E4B86AAC"
 },
@@ -891,7 +915,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACC3AC8E6A19BD9F94C2A31E5CA3CD97.jpg",
 "msg_id": "ACC3AC8E6A19BD9F94C2A31E5CA3CD97"
 },
@@ -899,7 +923,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACD685F25AD66964E8FEB4715A0EF5E0.jpg",
 "msg_id": "ACD685F25AD66964E8FEB4715A0EF5E0"
 },
@@ -907,7 +931,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACEE4731FE37A8EDA3FAAEC8964CB8F8.jpg",
 "msg_id": "ACEE4731FE37A8EDA3FAAEC8964CB8F8"
 },
@@ -915,7 +939,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACF18BB7F7C11A6CEA1DD53C336D9DFE.jpg",
 "msg_id": "ACF18BB7F7C11A6CEA1DD53C336D9DFE"
 },
@@ -923,7 +947,7 @@
 "date": "2026-11-10",
 "time": "13:34",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACFDA66FA0ACD6121F83B283CC016932.jpg",
 "msg_id": "ACFDA66FA0ACD6121F83B283CC016932"
 },
@@ -931,7 +955,7 @@
 "date": "2026-11-10",
 "time": "13:35",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC04E48B6476ED7C0165519109107CF8.jpg",
 "msg_id": "AC04E48B6476ED7C0165519109107CF8"
 },
@@ -939,7 +963,7 @@
 "date": "2026-11-10",
 "time": "13:35",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC320814C962BA8C320E46CCED1E717E.jpg",
 "msg_id": "AC320814C962BA8C320E46CCED1E717E"
 },
@@ -947,7 +971,7 @@
 "date": "2026-11-10",
 "time": "13:35",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACB1DC8249C1E009A1B256B695F5BEC0.jpg",
 "msg_id": "ACB1DC8249C1E009A1B256B695F5BEC0"
 },
@@ -955,7 +979,7 @@
 "date": "2026-11-10",
 "time": "13:35",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACF536E8210A4326D39B1304BE91C6BD.jpg",
 "msg_id": "ACF536E8210A4326D39B1304BE91C6BD"
 },
@@ -963,7 +987,7 @@
 "date": "2026-11-10",
 "time": "13:58",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACFF264C7F5DF9EB88194DFF88E4D1DF.jpg",
 "msg_id": "ACFF264C7F5DF9EB88194DFF88E4D1DF"
 },
@@ -971,7 +995,7 @@
 "date": "2026-11-10",
 "time": "14:00",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC7E5B646166E4C2E026526A52A05315.jpg",
 "msg_id": "AC7E5B646166E4C2E026526A52A05315"
 },
@@ -979,7 +1003,7 @@
 "date": "2026-11-10",
 "time": "14:00",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC96FAA61178096027144E96634C0A46.jpg",
 "msg_id": "AC96FAA61178096027144E96634C0A46"
 },
@@ -987,7 +1011,7 @@
 "date": "2026-11-10",
 "time": "14:00",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACCF9624F48424A949AC3D637F733054.jpg",
 "msg_id": "ACCF9624F48424A949AC3D637F733054"
 },
@@ -995,7 +1019,7 @@
 "date": "2026-11-10",
 "time": "14:00",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/ACDE2689AA31789F9EBCBF6115C1E897.jpg",
 "msg_id": "ACDE2689AA31789F9EBCBF6115C1E897"
 },
@@ -1003,7 +1027,7 @@
 "date": "2026-11-10",
 "time": "14:01",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC28CE1BEE99D370A4D69C54AE1C9A85.jpg",
 "msg_id": "AC28CE1BEE99D370A4D69C54AE1C9A85"
 },
@@ -1011,7 +1035,7 @@
 "date": "2026-11-10",
 "time": "14:01",
 "kind": "checkin",
-"caption": "Cambro washing in progress",
+"caption": "Cambro deep cleaning",
 "src": "photos/AC554AA3610ED90030B6EC0A58352285.jpg",
 "msg_id": "AC554AA3610ED90030B6EC0A58352285"
 },
@@ -1569,6 +1593,14 @@
 },
 {
 "date": "2026-11-18",
+"time": "15:53",
+"kind": "checkin",
+"caption": "Team check-in and daily briefing",
+"src": "photos/AC1651F06A70C92CB7E86F53BCF3B09D.jpg",
+"msg_id": "AC1651F06A70C92CB7E86F53BCF3B09D"
+},
+{
+"date": "2026-11-18",
 "time": "19:49",
 "kind": "dc",
 "caption": "Delivery challan",
@@ -1881,6 +1913,14 @@
 },
 {
 "date": "2026-11-23",
+"time": "17:14",
+"kind": "checkin",
+"caption": "Team check-in and daily briefing",
+"src": "photos/ACC27A5C2E6F9B7C071DBAE461CC3DAF.jpg",
+"msg_id": "ACC27A5C2E6F9B7C071DBAE461CC3DAF"
+},
+{
+"date": "2026-11-23",
 "time": "17:38",
 "kind": "dc",
 "caption": "Delivery challan",
@@ -2001,6 +2041,14 @@
 },
 {
 "date": "2026-11-24",
+"time": "13:33",
+"kind": "checkin",
+"caption": "Team check-in and daily briefing",
+"src": "photos/AC90467592B661F2746EF59B8930E18A.jpg",
+"msg_id": "AC90467592B661F2746EF59B8930E18A"
+},
+{
+"date": "2026-11-24",
 "time": "14:14",
 "kind": "dc",
 "caption": "Delivery challan",
@@ -2114,32 +2162,40 @@
 {
 "date": "2026-11-25",
 "time": "13:28",
-"kind": "other",
-"caption": "Washed Cambros ready for dispatch",
+"kind": "checkin",
+"caption": "Cambros lined up for deep cleaning",
 "src": "photos/AC740E1E867192C446B0913C1C35F6B5.jpg",
 "msg_id": "AC740E1E867192C446B0913C1C35F6B5"
 },
 {
 "date": "2026-11-25",
 "time": "13:28",
-"kind": "other",
-"caption": "Washed Cambros ready for dispatch",
+"kind": "checkin",
+"caption": "Cambros lined up for deep cleaning",
 "src": "photos/AC913AAF4731705840AF9594878D9486.jpg",
 "msg_id": "AC913AAF4731705840AF9594878D9486"
 },
 {
 "date": "2026-11-25",
+"time": "13:36",
+"kind": "checkin",
+"caption": "Team check-in and daily briefing",
+"src": "photos/AC5F3FE36820D10526BDA8156BDB6A5C.jpg",
+"msg_id": "AC5F3FE36820D10526BDA8156BDB6A5C"
+},
+{
+"date": "2026-11-25",
 "time": "13:46",
-"kind": "other",
-"caption": "Washed Cambros ready for dispatch",
+"kind": "checkin",
+"caption": "Cambros after deep cleaning",
 "src": "photos/AC111DA8BA0FE05912FD6D9421C3E2D7.jpg",
 "msg_id": "AC111DA8BA0FE05912FD6D9421C3E2D7"
 },
 {
 "date": "2026-11-25",
 "time": "13:46",
-"kind": "other",
-"caption": "Washed Cambros ready for dispatch",
+"kind": "checkin",
+"caption": "Cambros after deep cleaning",
 "src": "photos/ACBCA06E29EC56871106C2A17BFF5485.jpg",
 "msg_id": "ACBCA06E29EC56871106C2A17BFF5485"
 },
@@ -2281,6 +2337,14 @@
 },
 {
 "date": "2026-11-26",
+"time": "18:26",
+"kind": "checkin",
+"caption": "Team check-in and daily briefing",
+"src": "photos/AC782433EADBA0BD0DF0B3FF046456AA.jpg",
+"msg_id": "AC782433EADBA0BD0DF0B3FF046456AA"
+},
+{
+"date": "2026-11-26",
 "time": "20:18",
 "kind": "dc",
 "caption": "Delivery challan",
@@ -2361,6 +2425,14 @@
 },
 {
 "date": "2026-11-27",
+"time": "13:26",
+"kind": "checkin",
+"caption": "Team check-in and daily briefing",
+"src": "photos/A5C7D062EE82F501D85913AE904BF193.jpg",
+"msg_id": "A5C7D062EE82F501D85913AE904BF193"
+},
+{
+"date": "2026-11-27",
 "time": "17:52",
 "kind": "dc",
 "caption": "Delivery challan",
@@ -2406,6 +2478,94 @@
 "caption": "Delivery challan",
 "src": "photos/ACEB506B94AAC68A3203848B804E52C4.jpg",
 "msg_id": "ACEB506B94AAC68A3203848B804E52C4"
+},
+{
+"date": "2026-11-28",
+"time": "13:08",
+"kind": "checkin",
+"caption": "Wall and partition deep cleaning",
+"src": "photos/A517C513FBABEB20EBAEF39E13CC4E15.jpg",
+"msg_id": "A517C513FBABEB20EBAEF39E13CC4E15"
+},
+{
+"date": "2026-11-28",
+"time": "13:08",
+"kind": "checkin",
+"caption": "Floor and drain deep cleaning",
+"src": "photos/A54C94C0A444A77030885D10954E4728.jpg",
+"msg_id": "A54C94C0A444A77030885D10954E4728"
+},
+{
+"date": "2026-11-28",
+"time": "13:08",
+"kind": "checkin",
+"caption": "Floor and drain deep cleaning",
+"src": "photos/A597D109007A9466DDF81F32F4C91372.jpg",
+"msg_id": "A597D109007A9466DDF81F32F4C91372"
+},
+{
+"date": "2026-11-28",
+"time": "13:08",
+"kind": "checkin",
+"caption": "Equipment deep cleaning",
+"src": "photos/A5A70CF93CEC1336B3F85B63F4C8F03C.jpg",
+"msg_id": "A5A70CF93CEC1336B3F85B63F4C8F03C"
+},
+{
+"date": "2026-11-28",
+"time": "13:08",
+"kind": "checkin",
+"caption": "Wall and partition deep cleaning",
+"src": "photos/A5BBA065F6560668E6D0266ECD595F21.jpg",
+"msg_id": "A5BBA065F6560668E6D0266ECD595F21"
+},
+{
+"date": "2026-11-28",
+"time": "13:08",
+"kind": "checkin",
+"caption": "Floor and drain deep cleaning",
+"src": "photos/A5CD14448DB9280C575080669B30384A.jpg",
+"msg_id": "A5CD14448DB9280C575080669B30384A"
+},
+{
+"date": "2026-11-28",
+"time": "13:08",
+"kind": "checkin",
+"caption": "Equipment deep cleaning",
+"src": "photos/A5DC4F7DBACE5D12DB31AD36C78C38D7.jpg",
+"msg_id": "A5DC4F7DBACE5D12DB31AD36C78C38D7"
+},
+{
+"date": "2026-11-28",
+"time": "13:08",
+"kind": "checkin",
+"caption": "Wall and partition deep cleaning",
+"src": "photos/A5F50EA8FB5E75DB2EA786CC6D257A18.jpg",
+"msg_id": "A5F50EA8FB5E75DB2EA786CC6D257A18"
+},
+{
+"date": "2026-11-28",
+"time": "13:11",
+"kind": "checkin",
+"caption": "Pallet deep cleaning",
+"src": "photos/A5AF5BEE93A21D3BD6AE36BBF52390E5.jpg",
+"msg_id": "A5AF5BEE93A21D3BD6AE36BBF52390E5"
+},
+{
+"date": "2026-11-28",
+"time": "13:11",
+"kind": "checkin",
+"caption": "Pallet deep cleaning",
+"src": "photos/A5D493B9798699AE64F38516E64115C6.jpg",
+"msg_id": "A5D493B9798699AE64F38516E64115C6"
+},
+{
+"date": "2026-11-28",
+"time": "13:12",
+"kind": "checkin",
+"caption": "Pallet deep cleaning",
+"src": "photos/A56EBCBAF29C5E0435E1A7D7666A4051.jpg",
+"msg_id": "A56EBCBAF29C5E0435E1A7D7666A4051"
 },
 {
 "date": "2026-11-28",
