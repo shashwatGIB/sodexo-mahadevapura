@@ -460,22 +460,46 @@
  },
  {
   "date": "2026-11-28",
-  "items": null,
-  "total": null,
-  "source": "Report pending",
-  "provisional": true,
+  "items": {
+   "boxes": 401,
+   "steel_tray": 5,
+   "steel_container": 0,
+   "biryani_lagan": 0,
+   "rice_strainer": 0,
+   "tea_kettle": 0
+  },
+  "total": 406,
+  "source": "Daily facility report",
+  "provisional": false,
   "dc_photos": 0,
   "checkin_photos": 11,
   "photos_loaded": true
  },
  {
   "date": "2026-11-29",
+  "items": {
+   "boxes": 310,
+   "steel_tray": 0,
+   "steel_container": 0,
+   "biryani_lagan": 0,
+   "rice_strainer": 0,
+   "tea_kettle": 0
+  },
+  "total": 310,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 3,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-11-30",
   "items": null,
   "total": null,
   "source": "Report pending",
   "provisional": true,
-  "dc_photos": 3,
-  "checkin_photos": 0,
+  "dc_photos": 6,
+  "checkin_photos": 1,
   "photos_loaded": true
  }
 ]
