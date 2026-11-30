@@ -73,6 +73,10 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
     <svg id="chart" role="img" aria-label="Items washed per day, by item"></svg>
     <div class="legend" id="legend"></div>
   </section>
+  <section class="card" id="latest-card">
+    <h2>Latest check-in, cleaning and challan photos</h2>
+    <div id="latest"></div>
+  </section>
   <section>
     <h2 style="font-size:16px;margin:8px 0 10px">Day by day: items washed, delivery challans and check-in photos</h2>
     <div class="days" id="days"></div>
@@ -98,10 +102,10 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
   document.getElementById('sub').textContent = `${month} · ${first.slice(8)*1}–${last.slice(8)*1} ${month.split(' ')[0]} · InfinityBox daily service record`;
   const others = ITEMS.filter(([k])=>k!=='boxes').map(([k,l])=>`${l} ${fmtN(sumOf(k))}`).join(' · ');
   const k = [
-    [fmtN(total),'Items washed this month', `Over ${counted.length} days`],
-    [fmtN(sumOf('boxes')),'Cambro boxes', `Average ${fmtN(Math.round(sumOf('boxes')/Math.max(counted.length,1)))} a day`],
-    [fmtN(total-sumOf('boxes')),'Trays, containers, lagans and other kitchenware', others],
-    [fmtN(photos.filter(p=>p.kind==='dc').length),'Delivery challan copies', `${fmtN(photos.filter(p=>p.kind==='checkin').length)} check-in and cleaning photos`],
+    [fmtN(total),'Items washed this month', `Cambro boxes ${fmtN(sumOf('boxes'))} · ${others}`],
+    [fmtN(Math.round(total/Math.max(counted.length,1))),'Average per day', `Over ${counted.length} days with a report`],
+    [fmtN(photos.filter(p=>p.kind==='dc').length),'Delivery challan copies'],
+    [fmtN(photos.filter(p=>p.kind==='checkin').length),'Check-in photos (team, cleaning, deep cleaning)'],
   ];
   const kp=document.getElementById('kpis');
   k.forEach(([v,l,sub])=>{const c=el('div','kpi'); c.append(el('div','v',v), el('div','l',l)); if(sub) c.append(el('div','s',sub)); kp.append(c);});
@@ -142,9 +146,16 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
   draw(); new ResizeObserver(draw).observe(svg);
 
   const byDay={}; photos.forEach(p=>(byDay[p.date]=byDay[p.date]||[]).push(p));
+  const recent=[...photos].sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time));
+  const perDay={}; const latestCheckin=recent.filter(p=>p.kind!=='dc').filter(p=>(perDay[p.date]=(perDay[p.date]||0)+1)<=2).slice(0,12);
+  const pickLatest=[...latestCheckin, ...recent.filter(p=>p.kind==='dc').slice(0,6)];
+  const lgrid=el('div','grid');
+  pickLatest.forEach(p=>{ const f=el('figure','ph'); const im=el('img'); im.loading='lazy'; im.src=p.src; im.alt=p.caption; f.append(im, el('figcaption',null,`${dLabel(p.date)} · ${p.caption}`)); f.addEventListener('click',()=>openLB(p)); lgrid.append(f); });
+  if(pickLatest.length) document.getElementById('latest').append(lgrid); else document.getElementById('latest-card').style.display='none';
+  const openDate=([...daily].reverse().find(r=>(byDay[r.date]||[]).length)||daily[daily.length-1]).date;
   const list=document.getElementById('days');
   [...daily].reverse().forEach((r,idx)=>{
-    const ps=(byDay[r.date]||[]); const det=el('details','day'); if(idx===0) det.open=true;
+    const ps=(byDay[r.date]||[]); const det=el('details','day'); if(r.date===openDate) det.open=true;
     const s=el('summary'); s.append(el('span','d-date',dLabel(r.date)));
     const c=el('span','d-count'); c.textContent = r.total==null ? 'Count pending' : fmtN(r.total)+' items';
     s.append(c);
@@ -165,7 +176,7 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
       });
       if(!ps.length) body.append(el('p',null, r.photos_loaded ? 'No photos posted for this day.' : 'Photos for this day are being added.'));
     });
-    det.append(body); list.append(det); if(idx===0) det.dispatchEvent(new Event('toggle'));
+    det.append(body); list.append(det); if(det.open) det.dispatchEvent(new Event('toggle'));
   });
   const flat=photos;
   const lb=document.getElementById('lb'), lbi=lb.querySelector('img'), lbc=lb.querySelector('.cap'); let cur=-1;

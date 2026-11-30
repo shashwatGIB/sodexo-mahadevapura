@@ -2481,70 +2481,6 @@
 },
 {
 "date": "2026-11-28",
-"time": "13:08",
-"kind": "checkin",
-"caption": "Wall and partition deep cleaning",
-"src": "photos/A517C513FBABEB20EBAEF39E13CC4E15.jpg",
-"msg_id": "A517C513FBABEB20EBAEF39E13CC4E15"
-},
-{
-"date": "2026-11-28",
-"time": "13:08",
-"kind": "checkin",
-"caption": "Floor and drain deep cleaning",
-"src": "photos/A54C94C0A444A77030885D10954E4728.jpg",
-"msg_id": "A54C94C0A444A77030885D10954E4728"
-},
-{
-"date": "2026-11-28",
-"time": "13:08",
-"kind": "checkin",
-"caption": "Floor and drain deep cleaning",
-"src": "photos/A597D109007A9466DDF81F32F4C91372.jpg",
-"msg_id": "A597D109007A9466DDF81F32F4C91372"
-},
-{
-"date": "2026-11-28",
-"time": "13:08",
-"kind": "checkin",
-"caption": "Equipment deep cleaning",
-"src": "photos/A5A70CF93CEC1336B3F85B63F4C8F03C.jpg",
-"msg_id": "A5A70CF93CEC1336B3F85B63F4C8F03C"
-},
-{
-"date": "2026-11-28",
-"time": "13:08",
-"kind": "checkin",
-"caption": "Wall and partition deep cleaning",
-"src": "photos/A5BBA065F6560668E6D0266ECD595F21.jpg",
-"msg_id": "A5BBA065F6560668E6D0266ECD595F21"
-},
-{
-"date": "2026-11-28",
-"time": "13:08",
-"kind": "checkin",
-"caption": "Floor and drain deep cleaning",
-"src": "photos/A5CD14448DB9280C575080669B30384A.jpg",
-"msg_id": "A5CD14448DB9280C575080669B30384A"
-},
-{
-"date": "2026-11-28",
-"time": "13:08",
-"kind": "checkin",
-"caption": "Equipment deep cleaning",
-"src": "photos/A5DC4F7DBACE5D12DB31AD36C78C38D7.jpg",
-"msg_id": "A5DC4F7DBACE5D12DB31AD36C78C38D7"
-},
-{
-"date": "2026-11-28",
-"time": "13:08",
-"kind": "checkin",
-"caption": "Wall and partition deep cleaning",
-"src": "photos/A5F50EA8FB5E75DB2EA786CC6D257A18.jpg",
-"msg_id": "A5F50EA8FB5E75DB2EA786CC6D257A18"
-},
-{
-"date": "2026-11-28",
 "time": "13:11",
 "kind": "checkin",
 "caption": "Pallet deep cleaning",
@@ -2571,7 +2507,7 @@
 "date": "2026-11-28",
 "time": "13:15",
 "kind": "checkin",
-"caption": "Floor and drain deep cleaning",
+"caption": "Wall and partition deep cleaning",
 "src": "photos/AC167C801F790F17C416E3EDDC806371.jpg",
 "msg_id": "AC167C801F790F17C416E3EDDC806371"
 },
@@ -2587,7 +2523,7 @@
 "date": "2026-11-28",
 "time": "13:15",
 "kind": "checkin",
-"caption": "Floor and drain deep cleaning",
+"caption": "Wall and partition deep cleaning",
 "src": "photos/ACD1A4739CF8A6ED05AC72CD4BA4C1D7.jpg",
 "msg_id": "ACD1A4739CF8A6ED05AC72CD4BA4C1D7"
 },
@@ -2595,7 +2531,7 @@
 "date": "2026-11-28",
 "time": "13:15",
 "kind": "checkin",
-"caption": "Floor and drain deep cleaning",
+"caption": "Equipment deep cleaning",
 "src": "photos/ACD5643050A8F36F241ADD0F2740A81E.jpg",
 "msg_id": "ACD5643050A8F36F241ADD0F2740A81E"
 },
@@ -2611,7 +2547,7 @@
 "date": "2026-11-28",
 "time": "13:15",
 "kind": "checkin",
-"caption": "Floor and drain deep cleaning",
+"caption": "Equipment deep cleaning",
 "src": "photos/ACE7837B495CC2D633D6DFA2CC82DA63.jpg",
 "msg_id": "ACE7837B495CC2D633D6DFA2CC82DA63"
 },
@@ -2627,7 +2563,7 @@
 "date": "2026-11-28",
 "time": "13:15",
 "kind": "checkin",
-"caption": "Floor and drain deep cleaning",
+"caption": "Wall and partition deep cleaning",
 "src": "photos/ACED4A38A244082327192BE83A997A8D.jpg",
 "msg_id": "ACED4A38A244082327192BE83A997A8D"
 },
