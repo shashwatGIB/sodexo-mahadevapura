@@ -246,5 +246,29 @@
 "caption": "Team check-in and daily briefing",
 "src": "photos/AC214CC4F3FA936D913766930CBDD5CF.jpg",
 "msg_id": "AC214CC4F3FA936D913766930CBDD5CF"
+},
+{
+"date": "2026-12-05",
+"time": "17:26",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/AC578E3B0D892E07BFC30F702FAD4AA6.jpg",
+"msg_id": "AC578E3B0D892E07BFC30F702FAD4AA6"
+},
+{
+"date": "2026-12-05",
+"time": "19:43",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/A55641863774E2409B43B8552C147A35.jpg",
+"msg_id": "A55641863774E2409B43B8552C147A35"
+},
+{
+"date": "2026-12-05",
+"time": "21:00",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/A5C9DC93D416B0C148F7E664AE0C66CB.jpg",
+"msg_id": "A5C9DC93D416B0C148F7E664AE0C66CB"
 }
 ]
