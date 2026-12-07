@@ -318,5 +318,77 @@
 "caption": "Delivery challan",
 "src": "photos/ACF452C780F0028E7CD002A3F0E5E4E7.jpg",
 "msg_id": "ACF452C780F0028E7CD002A3F0E5E4E7"
+},
+{
+"date": "2026-12-06",
+"time": "22:12",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/ACBF31A4798DEC4D59DEA49555067E5B.jpg",
+"msg_id": "ACBF31A4798DEC4D59DEA49555067E5B"
+},
+{
+"date": "2026-12-07",
+"time": "12:40",
+"kind": "checkin",
+"caption": "Team check-in and daily briefing",
+"src": "photos/ACA8FD04B0D9C0469AB6C8594A7674B7.jpg",
+"msg_id": "ACA8FD04B0D9C0469AB6C8594A7674B7"
+},
+{
+"date": "2026-12-07",
+"time": "13:43",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/ACD0B5FDB26F958EC192FEF441C49519.jpg",
+"msg_id": "ACD0B5FDB26F958EC192FEF441C49519"
+},
+{
+"date": "2026-12-07",
+"time": "15:19",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/AC35F34F9234A997ECFF27DD3D862CE5.jpg",
+"msg_id": "AC35F34F9234A997ECFF27DD3D862CE5"
+},
+{
+"date": "2026-12-07",
+"time": "17:30",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/AC583D6E0C1F9A72D0A0A21C47B8CA30.jpg",
+"msg_id": "AC583D6E0C1F9A72D0A0A21C47B8CA30"
+},
+{
+"date": "2026-12-07",
+"time": "19:19",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/ACE73EDDD837AB9A37335ADB97890809.jpg",
+"msg_id": "ACE73EDDD837AB9A37335ADB97890809"
+},
+{
+"date": "2026-12-07",
+"time": "19:36",
+"kind": "other",
+"caption": "Pickup vehicle",
+"src": "photos/AC3C82E1988293A88D4AA8B781415F81.jpg",
+"msg_id": "AC3C82E1988293A88D4AA8B781415F81"
+},
+{
+"date": "2026-12-07",
+"time": "20:26",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/AC98C04BFE387B9002557A2EF15E39CD.jpg",
+"msg_id": "AC98C04BFE387B9002557A2EF15E39CD"
+},
+{
+"date": "2026-12-07",
+"time": "21:22",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/AC9AE567E43BE54E0566C9EC1A3C06F0.jpg",
+"msg_id": "AC9AE567E43BE54E0566C9EC1A3C06F0"
 }
 ]
