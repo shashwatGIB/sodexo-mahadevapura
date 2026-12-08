@@ -93,7 +93,17 @@
   "total": null,
   "source": "Report pending",
   "provisional": true,
-  "dc_photos": 6,
+  "dc_photos": 9,
+  "checkin_photos": 1,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-08",
+  "items": null,
+  "total": null,
+  "source": "Report pending",
+  "provisional": true,
+  "dc_photos": 14,
   "checkin_photos": 1,
   "photos_loaded": true
  }
