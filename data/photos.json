@@ -974,5 +974,45 @@
 "caption": "Delivery challan",
 "src": "photos/AC00073D41B6780D45B294E135A2CED9.jpg",
 "msg_id": "AC00073D41B6780D45B294E135A2CED9"
+},
+{
+"date": "2026-12-11",
+"time": "21:55",
+"kind": "checkin",
+"caption": "Cambros after deep cleaning",
+"src": "photos/AC32F212822AA838915E7F9A97176806.jpg",
+"msg_id": "AC32F212822AA838915E7F9A97176806"
+},
+{
+"date": "2026-12-11",
+"time": "21:55",
+"kind": "checkin",
+"caption": "Cambros after deep cleaning",
+"src": "photos/AC7F9225659BA4456F7B0E6C97872F5B.jpg",
+"msg_id": "AC7F9225659BA4456F7B0E6C97872F5B"
+},
+{
+"date": "2026-12-11",
+"time": "22:13",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/ACC1D635F220194186A22E91102E8DF7.jpg",
+"msg_id": "ACC1D635F220194186A22E91102E8DF7"
+},
+{
+"date": "2026-12-11",
+"time": "22:14",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/AC7E9FA19C7267EBB18F1DFCE6F9235A.jpg",
+"msg_id": "AC7E9FA19C7267EBB18F1DFCE6F9235A"
+},
+{
+"date": "2026-12-11",
+"time": "23:51",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/AC16D41F87CE6811672C4692AC44B6D5.jpg",
+"msg_id": "AC16D41F87CE6811672C4692AC44B6D5"
 }
 ]
