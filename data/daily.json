@@ -178,5 +178,15 @@
   "dc_photos": 17,
   "checkin_photos": 3,
   "photos_loaded": true
+ },
+ {
+  "date": "2026-12-12",
+  "items": null,
+  "total": null,
+  "source": "Report pending",
+  "provisional": true,
+  "dc_photos": 0,
+  "checkin_photos": 0,
+  "photos_loaded": true
  }
 ]
