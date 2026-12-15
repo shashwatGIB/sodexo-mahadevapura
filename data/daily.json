@@ -226,8 +226,8 @@
   "total": null,
   "source": "Report pending",
   "provisional": true,
-  "dc_photos": 6,
+  "dc_photos": 9,
   "checkin_photos": 0,
-  "photos_loaded": false
+  "photos_loaded": true
  }
 ]
