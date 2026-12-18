@@ -1158,5 +1158,29 @@
 "caption": "Delivery challan",
 "src": "photos/AC61D0DE1480E954E45F90411DD10D5F.jpg",
 "msg_id": "AC61D0DE1480E954E45F90411DD10D5F"
+},
+{
+"date": "2026-12-18",
+"time": "14:42",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/AC906E8D7A91A64AFE6654E416D6CA87.jpg",
+"msg_id": "AC906E8D7A91A64AFE6654E416D6CA87"
+},
+{
+"date": "2026-12-18",
+"time": "14:50",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/ACEC0139B8A934FFADB46F59D0D0D6E4.jpg",
+"msg_id": "ACEC0139B8A934FFADB46F59D0D0D6E4"
+},
+{
+"date": "2026-12-18",
+"time": "16:29",
+"kind": "checkin",
+"caption": "Cambro deep cleaning",
+"src": "photos/ACAA98B1ECA59D52E27E985CA0676C10.jpg",
+"msg_id": "ACAA98B1ECA59D52E27E985CA0676C10"
 }
 ]

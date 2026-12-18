@@ -226,11 +226,11 @@
    "boxes": 1017,
    "steel_tray": 33,
    "steel_container": 19,
-   "biryani_lagan": 0,
+   "biryani_lagan": 19,
    "rice_strainer": 0,
    "tea_kettle": 0
   },
-  "total": 1069,
+  "total": 1088,
   "source": "Daily facility report",
   "provisional": false,
   "dc_photos": 9,
@@ -239,32 +239,63 @@
  },
  {
   "date": "2026-12-15",
-  "items": null,
-  "total": null,
-  "source": "Report pending",
-  "provisional": true,
+  "items": {
+   "boxes": 1018,
+   "steel_tray": 33,
+   "steel_container": 30,
+   "biryani_lagan": 9,
+   "rice_strainer": 0,
+   "tea_kettle": 0
+  },
+  "total": 1090,
+  "source": "Daily facility report",
+  "provisional": false,
   "dc_photos": 3,
   "checkin_photos": 0,
   "photos_loaded": true
  },
  {
   "date": "2026-12-16",
-  "items": null,
-  "total": null,
-  "source": "Report pending",
-  "provisional": true,
+  "items": {
+   "boxes": 1027,
+   "steel_tray": 32,
+   "steel_container": 28,
+   "biryani_lagan": 27,
+   "rice_strainer": 0,
+   "tea_kettle": 0
+  },
+  "total": 1114,
+  "source": "Daily facility report",
+  "provisional": false,
   "dc_photos": 3,
   "checkin_photos": 1,
   "photos_loaded": true
  },
  {
   "date": "2026-12-17",
+  "items": {
+   "boxes": 1015,
+   "steel_tray": 31,
+   "steel_container": 22,
+   "biryani_lagan": 18,
+   "rice_strainer": 0,
+   "tea_kettle": 0
+  },
+  "total": 1086,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 2,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-18",
   "items": null,
   "total": null,
   "source": "Report pending",
   "provisional": true,
   "dc_photos": 2,
-  "checkin_photos": 0,
+  "checkin_photos": 1,
   "photos_loaded": true
  }
 ]
