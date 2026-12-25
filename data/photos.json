@@ -1417,6 +1417,22 @@
 },
 {
 "date": "2026-12-24",
+"time": "00:28",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/ACA49C2CDD0D6248C9081ABC53A9B4D2.jpg",
+"msg_id": "ACA49C2CDD0D6248C9081ABC53A9B4D2"
+},
+{
+"date": "2026-12-24",
+"time": "00:29",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/ACDED127D52B1B416D3727819D5F8254.jpg",
+"msg_id": "ACDED127D52B1B416D3727819D5F8254"
+},
+{
+"date": "2026-12-24",
 "time": "12:54",
 "kind": "dc",
 "caption": "Delivery challan",
@@ -1462,5 +1478,21 @@
 "caption": "Delivery challan",
 "src": "photos/AC6DFA5D7FAE79F372A737DDC32FF5C4.jpg",
 "msg_id": "AC6DFA5D7FAE79F372A737DDC32FF5C4"
+},
+{
+"date": "2026-12-25",
+"time": "16:30",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/AC618DDCA72E412A69BB16B2BD94A2B1.jpg",
+"msg_id": "AC618DDCA72E412A69BB16B2BD94A2B1"
+},
+{
+"date": "2026-12-25",
+"time": "17:39",
+"kind": "dc",
+"caption": "Delivery challan",
+"src": "photos/ACF2772E0D70B4D8D18B533D16D2BFE1.jpg",
+"msg_id": "ACF2772E0D70B4D8D18B533D16D2BFE1"
 }
 ]
